@@ -15,7 +15,7 @@ Profissional com experiência em consultoria comercial/operacional, construindo 
 - AWS Cloud Technical Essentials - 2026
 - Torne-se Especialista em Segurança da Informação (LinkedIn Learning) - 2025
 - Artificial Intelligence Fundamentals e Data Privacy Fundamentals (IBM, Credly) - 2025
-- Em andamento/planejamento: CompTIA Network+, CompTIA Security+, Hackers do Bem (MCTI/RNP), AWS Fundamentals e Google Cloud Security Engineer
+- Em andamento/planejamento: CompTIA Network+, CompTIA Security+, AWS Fundamentals e Google Cloud Security Engineer
 
 ## Projetos
 
