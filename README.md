@@ -1,6 +1,6 @@
 # Gleison Trevisol Furini
 
-Profissional em transição para tecnologia, com experiência em consultoria comercial e operações, construindo portfólio prático em cybersecurity em Ribeirão Preto/SP. Meu foco é transformar estudo em prova: auditoria, investigação e laboratório documentados.
+Profissional com experiência em consultoria comercial e operações, construindo portfólio prático em cybersecurity em Ribeirão Preto/SP. Meu foco é transformar estudos, atualidades em prova: auditoria, investigação e laboratório documentados.
 
 - Auditoria interna e conformidade: controles, PCI DSS, GDPR, SOC e LGPD
 - Investigação de phishing: cabeçalhos, SPF/DKIM/DMARC, IOCs defanged e regra Sigma
@@ -26,3 +26,4 @@ Profissional em transição para tecnologia, com experiência em consultoria com
 
 - LinkedIn: [linkedin.com/in/tfgleison](https://www.linkedin.com/in/tfgleison)
 - Credly: [credly.com/users/gleison-furini](https://www.credly.com/users/gleison-furini)
+- Instagram: [instagram.com/plurisec](https://www.instagram.com/plurisec)/
