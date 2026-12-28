@@ -1,6 +1,6 @@
 # Gleison Trevisol Furini
 
-Profissional com experiência em consultoria comercial e operações, construindo portfólio prático em cybersecurity em Ribeirão Preto/SP. Meu foco é transformar estudos, atualidades em prova: auditoria, investigação e laboratório documentados.
+Profissional com experiência em consultoria comercial e operações, construindo portfólio prático em Cybersecurity em Ribeirão Preto/SP. Meu foco é transformar estudos e atualizações, em prova: auditoria, investigação e laboratório documentados.
 
 - Auditoria interna e conformidade: controles, PCI DSS, GDPR, SOC e LGPD
 - Investigação de phishing: cabeçalhos, SPF/DKIM/DMARC, IOCs defanged e regra Sigma
@@ -15,7 +15,7 @@ Profissional com experiência em consultoria comercial e operações, construind
 - AWS Cloud Technical Essentials - 2026
 - Torne-se Especialista em Segurança da Informação (LinkedIn Learning) - 2025
 - Artificial Intelligence Fundamentals e Data Privacy Fundamentals (IBM, Credly) - 2025
-- Em andamento: Hackers do Bem (MCTI/RNP), AWS Fundamentals e Google Cloud Security Engineer
+- Em andamento/planejamento: CompTIA Network+, CompTIA Security+, Hackers do Bem (MCTI/RNP), AWS Fundamentals e Google Cloud Security Engineer
 
 ## Projetos
 
