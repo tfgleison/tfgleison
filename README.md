@@ -26,4 +26,4 @@ Profissional com experiência em consultoria comercial/operacional, construindo 
 
 - LinkedIn: [linkedin.com/in/tfgleison](https://www.linkedin.com/in/tfgleison)
 - Credly: [credly.com/users/gleison-furini](https://www.credly.com/users/gleison-furini)
-- Instagram: [instagram.com/plurisec](https://www.instagram.com/plurisec)/
+- Instagram: [instagram.com/plurisec](https://www.instagram.com/plurisec)
